@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="YLeqQyw2bE0rOySW-VYk">
+    <mxGraphModel dx="1702" dy="1055" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Vector&lt;br&gt;Интернет Магазин ПК" vertex="1">
+          <mxGeometry height="80" width="120" x="360" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Функции" vertex="1">
+          <mxGeometry height="60" width="120" x="144" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Пользователи" vertex="1">
+          <mxGeometry height="60" width="120" x="146" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-5" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;direction=west;" value="" vertex="1">
+          <mxGeometry height="290" width="94" x="266" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-6" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;direction=east;" value="" vertex="1">
+          <mxGeometry height="290" width="94" x="474" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Нефунциальные" vertex="1">
+          <mxGeometry height="60" width="120" x="568" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Ограничения" vertex="1">
+          <mxGeometry height="60" width="120" x="568" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;color: rgb(51, 51, 51); font-family: system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 13px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Каталог с фильтрами по совместимости&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="200" x="-150" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;color: rgb(51, 51, 51); font-family: system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 13px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Конфигуратор сборки с проверкой совместимости&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="200" x="-150" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-11" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;direction=west;" value="" vertex="1">
+          <mxGeometry height="120" width="94" x="50" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-12" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;direction=west;" value="" vertex="1">
+          <mxGeometry height="120" width="94" x="52" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;color: rgb(51, 51, 51); font-family: system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 13px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Гость и покупатель: каталог, корзина, заказы&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="200" x="-148" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;color: rgb(51, 51, 51); font-family: system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 13px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Менеджер и администратор: статусы, товары&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="200" x="-150" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-16" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;direction=east;" value="" vertex="1">
+          <mxGeometry height="120" width="94" x="688" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;color: rgb(51, 51, 51); font-family: system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 13px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Безопасность: хеширование паролей, защита от XSS и CSRF&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="200" x="782" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;color: rgb(51, 51, 51); font-family: system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 13px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Производительность: PostgreSQL, Gunicorn за Nginx&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="200" x="782" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-20" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;labelPerimeter=1;direction=east;" value="" vertex="1">
+          <mxGeometry height="120" width="94" x="688" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;color: rgb(51, 51, 51); font-family: system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 13px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Оплата при получении, без эквайринга&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="200" x="782" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="sPzyIDuI30uX-w-dYy9B-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;color: rgb(51, 51, 51); font-family: system-ui, -apple-system, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 13px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Один сервер на бюджетном хостинге&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="200" x="782" y="760" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
