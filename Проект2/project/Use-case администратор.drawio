@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Use-case покупатель" id="H46ZAFbkbljgJpndfryR">
+    <mxGraphModel dx="2887" dy="857" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-114" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Администратор" vertex="1">
+          <mxGeometry height="70" width="35" x="-790" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-115" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Управлять каталогом товаров" vertex="1">
+          <mxGeometry height="55" width="185" x="-630" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-116" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Управлять справочником услуг сервиса" vertex="1">
+          <mxGeometry height="55" width="185" x="-630" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-117" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Контролировать заказы и заявки" vertex="1">
+          <mxGeometry height="55" width="185" x="-630" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-118" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Управлять правами доступа" vertex="1">
+          <mxGeometry height="55" width="185" x="-630" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-119" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Создавать резервную копию БД" vertex="1">
+          <mxGeometry height="55" width="185" x="-630" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-120" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Настраивать диапазоны бюджета в подборе ПК" vertex="1">
+          <mxGeometry height="55" width="190" x="-330" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-121" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Удалять ошибочные записи" vertex="1">
+          <mxGeometry height="55" width="190" x="-330" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-122" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Управлять пользователями" vertex="1">
+          <mxGeometry height="55" width="190" x="-330" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-123" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Восстанавливать БД из копии" vertex="1">
+          <mxGeometry height="55" width="190" x="-330" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-124" edge="1" parent="1" source="vH0YHc2EBjM7CMkzWLV0-114" style="endArrow=none;html=1;" target="vH0YHc2EBjM7CMkzWLV0-115">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-125" edge="1" parent="1" source="vH0YHc2EBjM7CMkzWLV0-114" style="endArrow=none;html=1;" target="vH0YHc2EBjM7CMkzWLV0-116">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-126" edge="1" parent="1" source="vH0YHc2EBjM7CMkzWLV0-114" style="endArrow=none;html=1;" target="vH0YHc2EBjM7CMkzWLV0-117">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-127" edge="1" parent="1" source="vH0YHc2EBjM7CMkzWLV0-114" style="endArrow=none;html=1;" target="vH0YHc2EBjM7CMkzWLV0-118">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-128" edge="1" parent="1" source="vH0YHc2EBjM7CMkzWLV0-114" style="endArrow=none;html=1;" target="vH0YHc2EBjM7CMkzWLV0-119">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-129" edge="1" parent="1" source="vH0YHc2EBjM7CMkzWLV0-120" style="endArrow=open;endFill=0;dashed=1;html=1;" target="vH0YHc2EBjM7CMkzWLV0-115" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-130" edge="1" parent="1" source="vH0YHc2EBjM7CMkzWLV0-121" style="endArrow=open;endFill=0;dashed=1;html=1;" target="vH0YHc2EBjM7CMkzWLV0-117" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-131" edge="1" parent="1" source="vH0YHc2EBjM7CMkzWLV0-118" style="endArrow=open;endFill=0;dashed=1;html=1;" target="vH0YHc2EBjM7CMkzWLV0-122" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vH0YHc2EBjM7CMkzWLV0-132" edge="1" parent="1" source="vH0YHc2EBjM7CMkzWLV0-123" style="endArrow=open;endFill=0;dashed=1;html=1;" target="vH0YHc2EBjM7CMkzWLV0-119" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
